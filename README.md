@@ -6,7 +6,8 @@ converted financial figures into meaningful units, engineered new features like 
 and performed ranking, grouping, and filtering to uncover insights about top-performing movies, IMDb ratings, and actor popularity.
 
 
-What Did I Learn:
+What Did I Learn
+
 Inspecting and cleaning real datasets
 Handling missing values logically
 Feature engineering (profit calculation, unit conversion)
